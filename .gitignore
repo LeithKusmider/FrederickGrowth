@@ -1,0 +1,15 @@
+# Private key
+carto_key.txt
+
+# Large satellite files and zip files
+*.tif
+*.zip
+
+# City boundary shapefile
+Municipalities*/
+
+# NHGIS shapefiles, and NHGIS tables that may not be shared without permission
+nhgis*/
+
+# Copies of the web maps that the script saves
+webmap_*.html
